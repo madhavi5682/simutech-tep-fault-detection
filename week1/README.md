@@ -24,4 +24,4 @@ Each question has a check cell below it that prints "Question n passed" when the
 1. Select Runtime > Restart and run all, and make sure every check passes.
 2. Download the notebook (File > Download > Download .ipynb).
 3. Name the file `Assignment1_YourName.ipynb`.
-4. Submit using the link shared by your mentor: **[Submission link: to be added]**
+4. Submit using the link shared by your mentor: [https://forms.gle/vh8jtB8MkBw4Hime6](https://forms.gle/vh8jtB8MkBw4Hime6)

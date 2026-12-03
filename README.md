@@ -66,7 +66,7 @@ jupyter notebook
 1. In Colab, click **Runtime > Restart and run all** and make sure there are no errors.
 2. Click **File > Download > Download .ipynb**.
 3. Rename the file `Assignment1_YourName.ipynb` (use the right assignment number).
-4. Upload it here: **[Submission link: to be added]**
+4. Upload it here: [https://forms.gle/vh8jtB8MkBw4Hime6](https://forms.gle/vh8jtB8MkBw4Hime6)
 
 ## Credits
 
