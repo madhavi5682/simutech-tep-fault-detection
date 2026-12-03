@@ -18,7 +18,7 @@ It has six sections:
 
 Each question has a check cell below it that prints "Question n passed" when the answer is correct.
 
-**Due date:** to be announced by the mentor.
+**Deadline:** 10 December 2026
 
 ### Submission
 1. Select Runtime > Restart and run all, and make sure every check passes.
