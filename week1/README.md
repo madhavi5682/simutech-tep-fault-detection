@@ -9,7 +9,7 @@ Python basics, NumPy, Pandas, Matplotlib, and the introduction to the Tennessee 
 | File | Description |
 |------|-------------|
 | [Assignment1.pdf](Assignment1.pdf) | Assignment sheet (questions, marks and instructions) |
-| [Assignment1_Data_Basics.ipynb](Assignment1_Data_Basics.ipynb) | Starter notebook; open it in Google Colab |
+| [Assignment1_Data_Basics.ipynb](Assignment1_Data_Basics.ipynb) | The assignment notebook (questions, code cells and checks); open it in Google Colab |
 
 **Due date:** to be announced by the mentor.
 
