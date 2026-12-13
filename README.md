@@ -24,7 +24,8 @@ plus **21 different faults** (for example a feed composition step change or a st
 ├── README.md            <- you are here
 ├── requirements.txt     <- Python packages used in this project
 ├── data/                <- the TEP dataset (see data/README.md)
-└── week1/               <- Week 1: Python basics + Assignment 1
+├── week1/               <- Week 1: Python basics + Assignment 1
+└── week2/               <- Week 2: statistics for process data + Assignment 2
 ```
 
 New folders (`week2/`, `week3/`, ...) will be added as the project goes on.
