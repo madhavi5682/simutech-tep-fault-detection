@@ -29,7 +29,7 @@ How it works (same as Assignments 1 and 2):
 1. Select Runtime > Restart and run all, and make sure every check passes.
 2. Download the notebook (File > Download > Download .ipynb).
 3. Name the file `Assignment3_YourName.ipynb`.
-4. Submit using the link shared by your mentor: [https://forms.gle/vh8jtB8MkBw4Hime6](https://forms.gle/vh8jtB8MkBw4Hime6)
+4. Submit using the link shared by your mentor: [https://forms.gle/ANeujg5Fk3vJMxMu7](https://forms.gle/ANeujg5Fk3vJMxMu7)
 
 ### Stuck?
 - `NameError` means a cell above was not run. Use Runtime > Run before.
@@ -54,7 +54,7 @@ The assignment is the notebook [Assignment3B_PCA_and_ML.ipynb](Assignment3B_PCA_
 **Deadline:** 29 December 2026
 
 ### Submission
-Restart and run all (every cell should run without errors), download, name the file `Assignment3B_YourName.ipynb`, and submit at [https://forms.gle/vh8jtB8MkBw4Hime6](https://forms.gle/vh8jtB8MkBw4Hime6)
+Restart and run all (every cell should run without errors), download, name the file `Assignment3B_YourName.ipynb`, and submit at [https://forms.gle/ANeujg5Fk3vJMxMu7](https://forms.gle/ANeujg5Fk3vJMxMu7)
 
 ### Stuck?
 - Fit the scaler and PCA on `d00` (Section 2) or on `X_train` (Section 3) only. Use `.transform()` on everything else.
