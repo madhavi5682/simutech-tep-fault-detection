@@ -11,10 +11,12 @@ Open [Final_Task_AI_Control_Room.ipynb](Final_Task_AI_Control_Room.ipynb) and cl
 | 2. Build an alarm | a control chart, in 4 lines of code |
 | 3. Train an AI | your own ML model runs the plant |
 | 4. Beat the rivals | upgrade your AI for harder faults |
-| Final. Mystery plant | everyone's AI faces the same unknown plant on demo day |
+| 5. The mystery plant | your champion faces a plant that nobody has seen, and the first run is your official score |
 
 **Score** = faults caught % − false alarms % − 1 point for every 15 minutes of delay (10 at most). Bronze is 40, Silver is 60 and Gold is 80.
 
 **Rules:** write your own code, train only on the data given in the notebook, and do not use row numbers in your detector.
 
 **Submit by 5 January 2027:** download the notebook, name it `FinalTask_YourName.ipynb` and upload it at [https://forms.gle/ANeujg5Fk3vJMxMu7](https://forms.gle/ANeujg5Fk3vJMxMu7)
+
+`mystery_plant.csv` is the plant for Mission 5. The notebook loads it by itself, so you do not need to download it.
