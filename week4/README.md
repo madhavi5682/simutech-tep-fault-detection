@@ -17,6 +17,6 @@ Open [Final_Task_AI_Control_Room.ipynb](Final_Task_AI_Control_Room.ipynb) and cl
 
 **Rules:** write your own code, train only on the data given in the notebook, and do not use row numbers in your detector.
 
-**Submit by 5 January 2027:** download the notebook, name it `FinalTask_YourName.ipynb` and upload it at [https://forms.gle/ANeujg5Fk3vJMxMu7](https://forms.gle/ANeujg5Fk3vJMxMu7)
+**Submit by 5 January 2027:** download the notebook, name it `FinalTask_YourName.ipynb` and upload it at [https://forms.gle/RGqb6nRyv1jwsu486](https://forms.gle/RGqb6nRyv1jwsu486)
 
 `mystery_plant.csv` is the plant for Mission 5. The notebook loads it by itself, so you do not need to download it.
